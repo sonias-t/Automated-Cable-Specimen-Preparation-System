@@ -1,0 +1,38 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Python Cache (if Python tools are used)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build and Output Files
+build/
+dist/
+out/
+
+# Backup Files
+*.old
+*.backup
+
+# Environment and Secret Files
+.env
+.env.*
+!.env.example
+
+# Local Configuration
+*.local
